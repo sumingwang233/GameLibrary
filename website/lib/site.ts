@@ -13,7 +13,7 @@ export const asset = (name: string) => `${prefix}/assets/${name}`;
 export const home = (language: Language) => `${prefix}/${language === "zh-CN" ? "" : `${language}/`}`;
 
 export function metadata(language: Language): Metadata {
-  const origin = "https://sumingwang233.github.io/GameLibrary/";
+  const origin = "https://sumindlab.com/GameLibrary/";
   const t = translate(language);
   return {
     title: t("GameLibrary — 在一个地方管理本地游戏", "GameLibrary — 在一個地方管理本機遊戲", "GameLibrary — Your local games in one library", "GameLibrary — ローカルゲームをひとつのライブラリで管理"),

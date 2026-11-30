@@ -9,7 +9,7 @@ from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1] / "website/out"
-ORIGIN = "https://sumingwang233.github.io/GameLibrary/"
+ORIGIN = "https://sumindlab.com/GameLibrary/"
 PREFIX = "/GameLibrary/"
 
 
